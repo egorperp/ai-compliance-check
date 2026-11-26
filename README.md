@@ -11,7 +11,7 @@ It returns:
 
 Legal basis: Regulation (EU) 2024/1689 as amended by the Digital Omnibus on AI, Regulation (EU) 2026/1744 (in force 27 July 2026), and the GDPR. Last checked November 2026. Screening only, not legal advice.
 
-**Try it online:** https://yegor-ai.workers.dev/ai-act-check/
+**Try it online:** https://yegor-ai.yegorperekrostov.workers.dev/ai-act-check/
 
 ## Install
 
